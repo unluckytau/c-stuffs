@@ -1,2 +1,6 @@
-# c-stuffs
-repo for learning C
+# <p align="center"> _**C Stuffs**_ </p>
+
+
+#### Why?
+
+Just exploring!
